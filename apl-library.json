@@ -1,0 +1,20 @@
+{
+  "name": "moltgrid",
+  "package": "moltgrid",
+  "version": "1.0.0",
+  "title": "مكتبة moltgrid — مكتبة moltgrid للغة APL للغة APL",
+  "description": "مكتبة moltgrid للغة APL. كلمات عربية للغة APL تلف حزمة moltgrid.",
+  "entry": "moltgrid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "moltgrid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "moltgrid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-moltgrid"
+}

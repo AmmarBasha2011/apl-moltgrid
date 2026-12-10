@@ -3,7 +3,7 @@
  "package": "moltgrid",
  "version": "1.0.0",
  "title": "مكتبة moltgrid للغة APL",
- "description": "مكتبة moltgrid للغة APL. كلمات عربية للغة APL تلف حزمة moltgrid.",
+ "description": "بنية تحتية للوكلاء عبر MoltGrid بأسماء عربية: الدليل وأوامر الجلب.",
  "entry": "moltgrid_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
